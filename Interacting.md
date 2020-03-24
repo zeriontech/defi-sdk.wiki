@@ -3,7 +3,10 @@
 The main contract for interaction is **AdapterRegistry**.
 It allows to check balances and exchange rates for tokens used in the different protocols.
 
-#### `getBalances(address account) returns (ProtocolBalance[])`
+--- 
+```solidity
+getBalances(address account) returns (ProtocolBalance[])
+```
 
 The function takes account address as the only parameter.
 
@@ -66,32 +69,50 @@ The following object is an example of `ProtocolBalance` struct.
 }
 ```
 
-#### `getProtocolBalances(address account, string[] protocolNames) returns (ProtocolBalance[])`
+--- 
+```solidity
+getProtocolBalances(address account, string[] protocolNames) returns (ProtocolBalance[])
+```
 
 The function works exactly as `getBalances()`, but iterates only over the selected protocols. `protocolNames` consists of protocol names that are listed in [Supported protocols](#supported-protocols) section.
 
-#### `getProtocolNames() returns (string[])`
+--- 
+```solidity
+getProtocolNames() returns (string[])
+```
 
 The function returns the list of protocols supported by the **AdapterManager** contract.
 
-#### `getProtocolMetadata(string protocolName) returns (ProtocolMetadata)`
+--- 
+```solidity
+getProtocolMetadata(string protocolName) returns (ProtocolMetadata)
+```
 
 The function returns the protocol metadata, i.e. name, one line description, icon and website URL's, and version.
 This info may be upgraded by the `owner`.
 After any upgrade, the protocol version will be increased by 1.
 
-#### `getProtocolAdapters(string protocolName) returns (address[])`
+--- 
+```solidity
+getProtocolAdapters(string protocolName) returns (address[])
+```
  
  The function returns the list of protocol adapters for the given protocol name.
 After any upgrade, the protocol version will be increased by 1.
 
-#### `getSupportedTokens(address adapter) returns (address[])`
+--- 
+```solidity
+getSupportedTokens(address adapter) returns (address[])
+```
  
  The function returns the list supported tokens for the given adapter address.
 After any upgrade, the protocol version will be increased by 1.
 
-#### `getFullTokenBalance(string tokenType, address token) returns (FullTokenBalance)`
-#### `getFinalFullTokenBalance(string tokenType, address token) returns (FullTokenBalance)`
+--- 
+```solidity
+getFullTokenBalance(string tokenType, address token) returns (FullTokenBalance)
+getFinalFullTokenBalance(string tokenType, address token) returns (FullTokenBalance)
+```
 
 Both functions returns the representation of the token's full share (1e18) in the underlying tokens.
 The first one will show the real underlying tokens (e.g. cDAI and cUSDC for Curve Compound pool).
