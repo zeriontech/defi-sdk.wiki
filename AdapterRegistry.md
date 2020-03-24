@@ -11,24 +11,39 @@ Registry holding array of protocol adapters and checking balances and rates via 
 
 ### `view` functions
 
-#### `getBalances(address account) returns (ProtocolBalance[])`
+--- 
+```solidity
+getBalances(address account) returns (ProtocolBalance[])
+```
 
 Iterates over all the supported protocols, their adapters and supported assets and appends balances.
 
-#### `getProtocolBalances(address account, string[] protocolNames) returns (ProtocolBalance[])`
+--- 
+```solidity
+getProtocolBalances(address account, string[] protocolNames) returns (ProtocolBalance[])
+```
 
 Iterates over the `protocolNames`, their adapters and supported assets and appends balances.
 
-#### `function getAdapterBalances(address account, address[] adapters) public view returns (AdapterBalance[])`
+--- 
+```solidity
+function getAdapterBalances(address account, address[] adapters) returns (AdapterBalance[])
+```
 
 Iterates over `adapters` and their assets and appends balances.
 
-#### `function getFullTokenBalance(string tokenType, address token) external view returns (FullTokenBalance)`
+--- 
+```solidity
+function getFullTokenBalance(string tokenType, address token) returns (FullTokenBalance)
+```
 
 Returns the representation of the token's full share (1e18) in the underlying tokens.
 This function will show the real underlying tokens (e.g. cDAI and cUSDC for Curve Compound pool).
 
-#### `getFinalFullTokenBalance(string tokenType, address token) external view returns (FullTokenBalance)`
+--- 
+```solidity
+getFinalFullTokenBalance(string tokenType, address token) returns (FullTokenBalance)
+```
 
 Returns the representation of the token's full share (1e18) in the underlying tokens.
 This function will try to recover the "deepest" underlying tokens (e.g. DAI and USDC for Curve Compound pool).
@@ -49,45 +64,78 @@ mapping (address => address[]) internal supportedTokens;
 
 ### `onlyOwner` functions
 
-#### `addProtocols()`
+--- 
+```solidity
+addProtocols()
+```
 
-#### `removeProtocols()`
+--- 
+```solidity
+removeProtocols()
+```
 
-#### `updateProtocolMetadata()`
+--- 
+```solidity
+updateProtocolMetadata()
+```
 
 Increases protocol version by 1.
 
-#### `addProtocolAdapters()`
+--- 
+```solidity
+addProtocolAdapters()
+```
 
 Increases protocol version by 1.
 
-#### `removeProtocolAdapters()`
+--- 
+```solidity
+removeProtocolAdapters()
+```
 
 Increases protocol version by 1.
 
-#### `updateProtocolAdapterInfo()`
+--- 
+```solidity
+updateProtocolAdapterInfo()
+```
 
 Increases protocol version by 1.
 
 ### `view` functions
 
-#### `function getProtocolNames() public view returns (string[])`
+--- 
+```solidity
+function getProtocolNames() returns (string[])
+```
 
 Returns list of protocols' names.
 
-#### `function getProtocolMetadata(string protocolName) public view returns (ProtocolMetadata)`
+--- 
+```solidity
+function getProtocolMetadata(string protocolName) returns (ProtocolMetadata)
+```
 
 Returns name, description, websiteURL, iconURL and version of the protocol.
 
-#### `function getProtocolAdapters(string protocolName) public view returns (address[])`
+--- 
+```solidity
+function getProtocolAdapters(string protocolName) returns (address[])
+```
 
 Returns adapters addresses.
 
-#### `function getSupportedTokens(address adapter) public view returns (address[])`
+--- 
+```solidity
+function getSupportedTokens(address adapter) returns (address[])
+```
 
 Returns adapter's supported tokens.
 
-#### `isValidProtocol(string protocolName) public view returns (bool)`
+--- 
+```solidity
+isValidProtocol(string protocolName) returns (bool)
+```
 
 Returns `true` if protocol name is listed in the registry and `false` otherwise.
 
@@ -105,23 +153,41 @@ mapping (string => address) internal tokenAdapter;
 
 ### `onlyOwner` functions
 
-#### `addTokenAdapters()`
+--- 
+```solidity
+addTokenAdapters()
+```
 
-#### `removeTokenAdapters()`
+--- 
+```solidity
+removeTokenAdapters()
+```
 
-#### `updateTokenAdapter()`
+--- 
+```solidity
+updateTokenAdapter()
+```
 
 ### `view` functions
 
-#### `getTokenAdapterNames() public view returns (string[])`
+--- 
+```solidity
+getTokenAdapterNames() returns (string[])
+```
 
 Returns list of token adapters' names.
 
-#### `getTokenAdapter(string tokenAdapterName) public view returns (address)`
+--- 
+```solidity
+getTokenAdapter(string tokenAdapterName) returns (address)
+```
 
 Returns token adapter address.
 
-#### `isValidTokenAdapter(string tokenAdapterName) public view returns (bool)`
+--- 
+```solidity
+isValidTokenAdapter(string tokenAdapterName) returns (bool)
+```
 
 Returns `true` if token adapter name is listed in the registry and `false` otherwise.
 
