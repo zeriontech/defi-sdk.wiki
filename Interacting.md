@@ -1,4 +1,4 @@
-### Using **AdapterManager** with supported adapters.
+## Using **AdapterManager** with supported adapters.
 
 The main contract for interaction is **AdapterRegistry**.
 It allows to check balances and exchange rates for tokens used in the different protocols.
