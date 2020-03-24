@@ -58,7 +58,7 @@ Adapter for [curve.fi](https://curve.fi/) protocol.
 
 ## CurveTokenAdapter is [TokenAdapter](#tokenadapter-interface)
 
-Token adapter for Curve pool tokens.
+Token adapter for Curve pool tokens. Supports only Compound, Y, and BUSD pools.
 
 ## DyDxAssetAdapter is [ProtocolAdapter](#protocoladapter-interface)
 
