@@ -97,7 +97,7 @@ Both functions returns the representation of the token's full share (1e18) in th
 The first one will show the real underlying tokens (e.g. cDAI and cUSDC for Curve Compound pool).
 The second will try to recover the "deepest" underlying tokens (e.g. DAI and USDC for Curve Compound pool).
 
-### Using **AdapterManager** with non-supported adapters.
+## Using **AdapterManager** with non-supported adapters.
 
 In case adapter or asset is not supported by **AdapterManager** contract, functions with adapters (and assets) being function's arguments may be used (e.g. `getAdapterBalances()` function).
 In this case, one should be sure that token type used in the adapter is supported by the registry (or use "ERC20" token type instead).
