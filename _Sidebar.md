@@ -1,6 +1,6 @@
   * [Home](./Home)
   * [Interacting](./Interacting)
   * [Contributing](./Contributing)
-  * [Adapters](./AdapterRegistry)
+  * [AdapterRegistry](./AdapterRegistry)
   * [Adapters](./Adapters)
   * [Interactive adapters](./Interactive-adapters)
