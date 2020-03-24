@@ -3,7 +3,7 @@
 Once a protocol is added to **AdapterRegistry** contract, it will immediately appear in all the interfaces that use DeFi SDK (including Zerion). In order to add protocol to to DeFi SDK one has to implement the following contracts.
 
 ### `ProtocolAdapter`
-To create new protocol adapter, one have to implement [ProtocolAdapter](./contracts/adapters/ProtocolAdapter.sol) interface.
+To create new protocol adapter, one has to implement [ProtocolAdapter](./contracts/adapters/ProtocolAdapter.sol) interface.
 `adapterType()`, `tokenType()`, and `getBalance()` functions MUST be implemented.
 
 > **NOTE**: only `internal constant` state variables MUST be used, i.e. adapter MUST be stateless.
@@ -31,7 +31,7 @@ The function MUST return balance of given asset held on the protocol for the giv
 
 ### `TokenAdapter`
 
-To create new token adapter, one have to implement [TokenAdapter](./constract/adapters/TokenAdapter.sol) interface.
+To create new token adapter, one has to implement [TokenAdapter](./constract/adapters/TokenAdapter.sol) interface.
 
 #### `getMetadata(address token) external view returns (TokenMetadata memory)`
 
