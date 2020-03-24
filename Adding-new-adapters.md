@@ -35,8 +35,6 @@ The function has two arguments of `address` type:
 the first one is token address and the second one is account address.
 The function MUST return balance of given asset held on the protocol for the given account for "Asset" adapter type. The function MUST return the amount of tokens owed to the protocol by the given user for "Debt" adapter type.
 
---- 
-
 ### `TokenAdapter`
 
 To create new token adapter, one has to implement [TokenAdapter](../blob/master/contracts/adapters/TokenAdapter.sol) interface.
