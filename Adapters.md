@@ -136,17 +136,26 @@ Adapters inheriting this interface MUST be stateless.
 Only `internal constant` state variables MUST be used.
 Only `internal` functions SHOULD be used.
 
-### Functions
+### `view` functions
 
-#### `adapterType() external pure returns (string)`
+--- 
+```solidity
+adapterType() returns (string)
+```
 
 MUST return "Asset" or "Debt".
 
-#### `tokenType() external pure returns (string)`
+--- 
+```solidity
+tokenType() returns (string)
+```
 
 MUST return token type (default is "ERC20").
 
-#### `function getBalance(address token, address account) external view returns (uint256)`
+--- 
+```solidity
+function getBalance(address token, address account) returns (uint256)
+```
 
 MUST return amount of the given token locked on the protocol or owed to the protocol by the given account.
 
@@ -158,12 +167,17 @@ Adapters inheriting this interface MUST be stateless.
 Only `internal constant` state variables MUST be used.
 Only `internal` functions SHOULD be used.
 
-### Functions
+### `view` functions
+--- 
+```solidity
+function getMetadata(address token) returns (TokenMetadata)
+```
 
-#### `function getMetadata(address token) external view returns (TokenMetadata)`
+MUST return `TokenMetadata` struct with ERC20-style token info.
 
-MUST return TokenMetadata struct with ERC20-style token info.
+--- 
+```solidity
+function getComponents(address token) returns (Component[])
+```
 
-#### `function getComponents(address token) external view returns (Component[])`
-
-MUST return array of Component structs with underlying tokens rates for the given token.
+MUST return array of `Component` structs with underlying tokens rates for the given token.
