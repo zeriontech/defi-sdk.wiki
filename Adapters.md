@@ -132,7 +132,7 @@ Adapter for 0x Staking protocol.
 
 Interface for protocol adapters.
 Includes all the functions required to be implemented.
-Adapters inheriting this interface MUST be stateless.
+> **NOTE**: Adapters inheriting this interface MUST be stateless.
 Only `internal constant` state variables MUST be used.
 Only `internal` functions SHOULD be used.
 
@@ -163,7 +163,7 @@ MUST return amount of the given token locked on the protocol or owed to the prot
 
 Interface for token adapters.
 Includes all the functions required to be implemented.
-Adapters inheriting this interface MUST be stateless.
+> **NOTE**: Adapters inheriting this interface MUST be stateless.
 Only `internal constant` state variables MUST be used.
 Only `internal` functions SHOULD be used.
 
