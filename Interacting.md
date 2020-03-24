@@ -1,0 +1,103 @@
+The main contract for interaction is **AdapterRegistry**.
+It allows to check balances and exchange rates for tokens used in the different protocols.
+
+#### `getBalances(address account) returns (ProtocolBalance[])`
+
+The function takes account address as the only parameter.
+
+It iterates over supported protocols, all their adapters and supported tokens and return balances of the tokens locked on the supported protocols.
+
+The function returns an array of the `ProtocolBalance` structs.
+Its exact definition may be found in [Structs.sol](../../blob/master/contracts/Structs.sol).
+This struct has protocol metadata as the first field.
+After that, adapter balances are added.
+The following object is an example of `ProtocolBalance` struct.
+
+```javascript
+{
+  metadata : {
+    name: "Curve",
+    description: "Exchange liquidity pool for stablecoin trading",
+    iconURL: "protocol-icons.s3.amazonaws.com/curve.fi.png",
+    websiteURL: "curve.fi",
+    version: 1,
+  },
+  adapterBalances: [
+    {
+      adapterType: "Asset",
+      balances: [
+        {
+          base: {
+            info: {
+              token: "0x3740fb63ab7a09891d7c0d4299442A551D06F5fD",
+              name: "cDAI+cUSDC pool",
+              symbol: "cDAI+cUSDC",
+              decimals: 18
+            },
+            value: 398803979082926895
+          },
+          underlying: [
+            {
+              info: {
+                token: "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+                name: "Dai Stablecoin",
+                symbol: "DAI",
+                decimals: 18
+              },
+              value: 31350436734836604220961509427578200
+            },
+            {
+              info: {
+                token: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+                name: "USD//C",
+                symbol: "USDC",
+                decimals: 6
+              },
+              value: 370922396493302226989865
+            }
+          ]
+        },
+        ...
+      ]
+    }
+  ]
+}
+```
+
+#### `getProtocolBalances(address account, string[] protocolNames) returns (ProtocolBalance[])`
+
+The function works exactly as `getBalances()`, but iterates only over the selected protocols. `protocolNames` consists of protocol names that are listed in [Supported protocols](#supported-protocols) section.
+
+#### `getProtocolNames() returns (string[])`
+
+The function returns the list of protocols supported by the **AdapterManager** contract.
+
+#### `getProtocolMetadata(string protocolName) returns (ProtocolMetadata)`
+
+The function returns the protocol metadata, i.e. name, one line description, icon and website URL's, and version.
+This info may be upgraded by the `owner`.
+After any upgrade, the protocol version will be increased by 1.
+
+#### `getProtocolAdapters(string protocolName) returns (address[])`
+ 
+ The function returns the list of protocol adapters for the given protocol name.
+After any upgrade, the protocol version will be increased by 1.
+
+#### `getSupportedTokens(address adapter) returns (address[])`
+ 
+ The function returns the list supported tokens for the given adapter address.
+After any upgrade, the protocol version will be increased by 1.
+
+#### `getFullTokenBalance(string tokenType, address token) returns (FullTokenBalance)`
+#### `getFinalFullTokenBalance(string tokenType, address token) returns (FullTokenBalance)`
+
+Both functions returns the representation of the token's full share (1e18) in the underlying tokens.
+The first one will show the real underlying tokens (e.g. cDAI and cUSDC for Curve Compound pool).
+The second will try to recover the "deepest" underlying tokens (e.g. DAI and USDC for Curve Compound pool).
+
+### Using **AdapterManager** with non-supported adapters.
+
+In case adapter or asset is not supported by **AdapterManager** contract, functions with adapters (and assets) being function's arguments may be used (e.g. `getAdapterBalances()` function).
+In this case, one should be sure that token type used in the adapter is supported by the registry (or use "ERC20" token type instead).
+
+More detailed information about adapters may be found in [adapters documentation](../../blob/master/docs/ADAPTERS.md).
