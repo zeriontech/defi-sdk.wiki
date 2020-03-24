@@ -26,6 +26,7 @@ The function has no arguments and MUST return type of the token used by the adap
 - "ERC20" is the default type;
 - "AToken", "CToken", "YToken", "Uniswap pool token", "Curve pool token", "PoolTogether pool" are the currently supported ones.
 --- 
+
 ```javascript
 getBalance(address token, address account) returns (uint256)
 ```
@@ -33,7 +34,9 @@ getBalance(address token, address account) returns (uint256)
 The function has two arguments of `address` type:
 the first one is token address and the second one is account address.
 The function MUST return balance of given asset held on the protocol for the given account for "Asset" adapter type. The function MUST return the amount of tokens owed to the protocol by the given user for "Debt" adapter type.
+
 --- 
+
 ### `TokenAdapter`
 
 To create new token adapter, one has to implement [TokenAdapter](./constract/adapters/TokenAdapter.sol) interface.
