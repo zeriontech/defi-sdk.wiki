@@ -4,6 +4,9 @@ Here you can find the following instructions:
 
 - [How to interact with DeFi SDK contracts](./Interacting)
 - [How to add your protocol to DeFi SDK](./Contributing)
-- [Detailed AdapterRegistry documentation](./AdapterRegistry)
-- [Detailed adapters documentation](./Adapters)
-- [Future plans](./Interactive-adapters)
+
+Also, you can find detailed documentation on
+- [AdapterRegistry](./AdapterRegistry)
+- [Protocol adapters](./Adapters)
+
+Finally, we share our [further plans](./Interactive-adapters)!
