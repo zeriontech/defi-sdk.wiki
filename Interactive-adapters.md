@@ -4,7 +4,7 @@ In this section, further plans are described.
   - [Planned architecture](#planned-architecture)
   - [Logic](#logic)
   - [TokenSpender](#tokenspender)
-  - [interactiveAdapters/InteractiveAdapter (interface)](#interactiveadapter-is-adapter-interface)
+  - [interactiveAdapters/InteractiveAdapter (interface)](#interactiveadapter-is-protocoladapter-interface)
   - [Use-cases for Logic contract](#use-cases-for-logic-contract)
     * [Swap cDAI to DSR (Chai)](#swap-cdai-to-dsr-chai)
 
