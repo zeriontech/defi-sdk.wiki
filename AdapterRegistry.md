@@ -66,38 +66,38 @@ mapping (address => address[]) internal supportedTokens;
 
 --- 
 ```solidity
-addProtocols()
+function addProtocols(string[] protocolNames, ProtocolMetadata[] metadata, address[][] adapters, address[][][] tokens)
 ```
 
 --- 
 ```solidity
-removeProtocols()
+function removeProtocols(string[] protocolNames)
 ```
 
 --- 
 ```solidity
-updateProtocolMetadata()
-```
-
-Increases protocol version by 1.
-
---- 
-```solidity
-addProtocolAdapters()
+function updateProtocolMetadata(string protocolName, string name, string description, string websiteURL, string iconURL)
 ```
 
 Increases protocol version by 1.
 
 --- 
 ```solidity
-removeProtocolAdapters()
+function addProtocolAdapters(string protocolName, address[] adapters, address[][] tokens)
 ```
 
 Increases protocol version by 1.
 
 --- 
 ```solidity
-updateProtocolAdapterInfo()
+function removeProtocolAdapters(string protocolName, uint256[] adapterIndices)
+```
+
+Increases protocol version by 1.
+
+--- 
+```solidity
+function updateProtocolAdapter(string protocolName, uint256 index, address newAdapterAddress, address[] newSupportedTokens)
 ```
 
 Increases protocol version by 1.
@@ -155,17 +155,17 @@ mapping (string => address) internal tokenAdapter;
 
 --- 
 ```solidity
-addTokenAdapters()
+function addTokenAdapters(string[] tokenAdapterNames, address[] adapters)
 ```
 
 --- 
 ```solidity
-removeTokenAdapters()
+function removeTokenAdapters(string[] tokenAdapterNames)
 ```
 
 --- 
 ```solidity
-updateTokenAdapter()
+function updateTokenAdapter(string tokenAdapterName, address adapter)
 ```
 
 ### `view` functions
