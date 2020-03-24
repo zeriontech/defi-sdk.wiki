@@ -9,7 +9,7 @@ To create new protocol adapter, one has to implement [ProtocolAdapter](./contrac
 > **NOTE**: only `internal constant` state variables MUST be used, i.e. adapter MUST be stateless.
 Only `internal` functions SHOULD be used, as all the other functions will not be accessible by **AdapterRegistry** contract.
 ---
-```javascript
+```solidity
 adapterType() returns (string)
 ```
 The function has no arguments and MUST return type of the adapter:
@@ -17,7 +17,7 @@ The function has no arguments and MUST return type of the adapter:
 - "Debt" in case the adapter returns the amount of account's debt to the protocol.
 
 ---
-```javascript
+```solidity
 tokenType() returns (string)
 ```
 
@@ -27,7 +27,7 @@ The function has no arguments and MUST return type of the token used by the adap
 - "AToken", "CToken", "YToken", "Uniswap pool token", "Curve pool token", "PoolTogether pool" are the currently supported ones.
 --- 
 
-```javascript
+```solidity
 getBalance(address token, address account) returns (uint256)
 ```
 
@@ -41,7 +41,8 @@ The function MUST return balance of given asset held on the protocol for the giv
 
 To create new token adapter, one has to implement [TokenAdapter](./constract/adapters/TokenAdapter.sol) interface.
 
-```javascript
+--- 
+```solidity
 getMetadata(address token) external view returns (TokenMetadata memory)
 ```
 
@@ -54,7 +55,7 @@ The function MUST return the ERC20-style token metadata, namely:
 - `decimals`: `uint8` number with token decimals.
 --- 
 
-```javascript
+```solidity
 getComponents(address token) external view returns (Component[] memory)
 ```
 
