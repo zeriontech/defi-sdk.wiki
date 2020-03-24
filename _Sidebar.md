@@ -1,4 +1,5 @@
   * [Home](./Home)
   * [Interacting](./Interacting)
   * [Contributing](./Contributing)
-  * [Contracts](./Contracts)
+  * [Adapters](./Adapters)
+  * [Interactive adapters](./Interactive-adapters)
