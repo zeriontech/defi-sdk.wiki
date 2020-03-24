@@ -102,4 +102,4 @@ The second will try to recover the "deepest" underlying tokens (e.g. DAI and USD
 In case adapter or asset is not supported by **AdapterManager** contract, functions with adapters (and assets) being function's arguments may be used (e.g. `getAdapterBalances()` function).
 In this case, one should be sure that token type used in the adapter is supported by the registry (or use "ERC20" token type instead).
 
-More detailed information about adapters may be found in [contracts documentation](./Contracts).
+More detailed information about adapters may be found in [adapters](./Adapters) and [AdapterRegistry](./AdapterRegistry) documentation.
