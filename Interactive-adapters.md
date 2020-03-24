@@ -27,7 +27,7 @@ function executeActions(Action[] actions, Approval[] approvals, bytes signature)
 
 ## TokenSpender
 
-Sends all the assets under the request of Logic contract. Adds all the transferred assets to the list of withdrawable/toBeWithdrawn/resulting tokens.
+Sends all the assets under the request of Logic contract. Adds all the transferred assets to the list of resulting tokens.
 
 ```javascript
 function transferApprovedAssets(Approval[] approvals) external returns (address[])
