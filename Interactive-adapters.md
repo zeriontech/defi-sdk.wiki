@@ -44,7 +44,7 @@ Only `internal constant` state variables may be used.
 
 --- 
 ```solidity
-deposit(address, uint256, bytes memory) external payable virtual returns (address[] memory)
+deposit(address, uint256, bytes) payable returns (address[])
 ```
 
 Deposits assets to the lending/borrow/swap/liquidity.
@@ -52,7 +52,7 @@ MUST return addresses of the assets sent back to the `msg.sender`.
 
 --- 
 ```solidity
-withdraw(address, uint256, bytes memory) external payable virtual returns (address[] memory)
+withdraw(address, uint256, bytes) payable returns (address[])
 ```
 
 Withdraws assets from the lending/borrow/liquidity.
