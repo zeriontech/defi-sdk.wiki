@@ -19,9 +19,10 @@ In this section, further plans are described.
 0. (optional) Verifies the supplied signature and extracts the address of spender from it.
 1. Iterates over array of actions, checks adapter in **AdapterRegistry**, and delegatecalls corresponding InteractiveAdapter with assets, amounts, and additional data as arguments (deposit, or withdraw).
 2. Returns all the resulting tokens back to the account.
+
 ```javascript
-function executeActions(Action[] actions) external payable;
-function executeActions(Action[] actions, Approval[] approvals, bytes signature) external payable;
+function executeActions(Action[] actions) payable
+function executeActions(Action[] actions, Approval[] approvals, bytes signature) payable
 ```
 
 ## TokenSpender
@@ -41,12 +42,18 @@ Only `internal constant` state variables may be used.
 
 ### Functions
 
-#### `deposit(address, uint256, bytes memory) external payable virtual returns (address[] memory)`
+--- 
+```solidity
+deposit(address, uint256, bytes memory) external payable virtual returns (address[] memory)
+```
 
 Deposits assets to the lending/borrow/swap/liquidity.
 MUST return addresses of the assets sent back to the `msg.sender`.
 
-#### `withdraw(address, uint256, bytes memory) external payable virtual returns (address[] memory)`
+--- 
+```solidity
+withdraw(address, uint256, bytes memory) external payable virtual returns (address[] memory)
+```
 
 Withdraws assets from the lending/borrow/liquidity.
 MUST return addresses of the assets sent back to the `msg.sender`.
