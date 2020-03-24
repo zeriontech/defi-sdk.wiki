@@ -39,7 +39,7 @@ The function MUST return balance of given asset held on the protocol for the giv
 
 ### `TokenAdapter`
 
-To create new token adapter, one has to implement [TokenAdapter](./constract/adapters/TokenAdapter.sol) interface.
+To create new token adapter, one has to implement [TokenAdapter](../blob/master/contracts/adapters/TokenAdapter.sol) interface.
 
 --- 
 ```solidity
