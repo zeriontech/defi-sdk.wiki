@@ -13,14 +13,14 @@ Registry holding array of protocol adapters and checking balances and rates via 
 
 --- 
 ```solidity
-getBalances(address account) returns (ProtocolBalance[])
+function getBalances(address account) returns (ProtocolBalance[])
 ```
 
 Iterates over all the supported protocols, their adapters and supported assets and appends balances.
 
 --- 
 ```solidity
-getProtocolBalances(address account, string[] protocolNames) returns (ProtocolBalance[])
+function getProtocolBalances(address account, string[] protocolNames) returns (ProtocolBalance[])
 ```
 
 Iterates over the `protocolNames`, their adapters and supported assets and appends balances.
@@ -42,7 +42,7 @@ This function will show the real underlying tokens (e.g. cDAI and cUSDC for Curv
 
 --- 
 ```solidity
-getFinalFullTokenBalance(string tokenType, address token) returns (FullTokenBalance)
+function getFinalFullTokenBalance(string tokenType, address token) returns (FullTokenBalance)
 ```
 
 Returns the representation of the token's full share (1e18) in the underlying tokens.
@@ -134,7 +134,7 @@ Returns adapter's supported tokens.
 
 --- 
 ```solidity
-isValidProtocol(string protocolName) returns (bool)
+function isValidProtocol(string protocolName) returns (bool)
 ```
 
 Returns `true` if protocol name is listed in the registry and `false` otherwise.
@@ -172,21 +172,21 @@ function updateTokenAdapter(string tokenAdapterName, address adapter)
 
 --- 
 ```solidity
-getTokenAdapterNames() returns (string[])
+function getTokenAdapterNames() returns (string[])
 ```
 
 Returns list of token adapters' names.
 
 --- 
 ```solidity
-getTokenAdapter(string tokenAdapterName) returns (address)
+function getTokenAdapter(string tokenAdapterName) returns (address)
 ```
 
 Returns token adapter address.
 
 --- 
 ```solidity
-isValidTokenAdapter(string tokenAdapterName) returns (bool)
+function isValidTokenAdapter(string tokenAdapterName) returns (bool)
 ```
 
 Returns `true` if token adapter name is listed in the registry and `false` otherwise.
