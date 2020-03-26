@@ -10,8 +10,9 @@
   - [adapters/curve/CurveTokenAdapter](#curvetokenadapter-is-tokenadapter)
   - [adapters/dydx/DyDxAssetAdapter](#dydxassetadapter-is-protocoladapter)
   - [adapters/dydx/DyDxDebtAdapter](#dydxdebtadapter-is-protocoladapter)
-  - [adapters/iearn/IearnAssetAdapter](#iearnassetadapter-is-protocoladapter)
-  - [adapters/iearn/IearnDebtAdapter](#iearndebtadapter-is-protocoladapter)
+  - [adapters/idle/IdleAdapter](#idleadapter-is-protocoladapter)
+  - [adapters/idle/IearnTokenAdapter](#iearntokenadapter-is-tokenadapter)
+  - [adapters/iearn/IearnAdapter](#iearnadapter-is-protocoladapter)
   - [adapters/iearn/IearnTokenAdapter](#iearntokenadapter-is-tokenadapter)
   - [adapters/maker/ChaiAdapter](#chaiadapter-is-protocoladapter)
   - [adapters/maker/DSRAdapter](#dsradapter-is-protocoladapter)
@@ -67,6 +68,14 @@ Asset adapter for dYdX protocol.
 ## DyDxDebtAdapter is [ProtocolAdapter](#protocoladapter-interface)
 
 Debt adapter for dYdX protocol.
+
+## IdleAdapter is [ProtocolAdapter](#protocoladapter-interface)
+
+Adapter for [idle.finance](https://idle.finance/) protocol.
+
+## IdleTokenAdapter is [TokenAdapter](#tokenadapter-interface)
+
+Token adapter for IdleTokens.
 
 ## IearnAdapter is [ProtocolAdapter](#protocoladapter-interface)
 
