@@ -16,21 +16,31 @@ Registry holding array of protocol adapters and checking balances and rates via 
 function getBalances(address account) returns (ProtocolBalance[])
 ```
 
-Iterates over all the supported protocols, their adapters and supported assets and appends balances.
+Iterates over all the supported protocols, their adapters and supported tokens and appends balances.
+> NOTE! Filters out zero balances, adapters, and protocols without positive balances.
 
 --- 
 ```solidity
 function getProtocolBalances(address account, string[] protocolNames) returns (ProtocolBalance[])
 ```
 
-Iterates over the `protocolNames`, their adapters and supported assets and appends balances.
+Iterates over the `protocolNames`, their adapters and supported tokens and appends balances.
+> NOTE! Filters out zero balances, adapters, and protocols without positive balances.
 
 --- 
 ```solidity
 function getAdapterBalances(address account, address[] adapters) returns (AdapterBalance[])
 ```
 
-Iterates over `adapters` and their assets and appends balances.
+Iterates over `adapters` and their tokens and appends balances.
+> NOTE! Filters out zero balances and adapters without positive balances.
+
+---
+```solidity
+function getAdapterBalance(address account, address adapter, address[] tokens) returns (AdapterBalance)
+```
+Iterates over `tokens` and appends balances.
+> NOTE! Filters out zero balances without positive balances.
 
 --- 
 ```solidity
