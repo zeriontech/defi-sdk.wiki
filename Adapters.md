@@ -3,6 +3,8 @@
   - [adapters/aave/AaveAssetAdapter](#aaveassetadapter-is-protocoladapter)
   - [adapters/aave/AaveDebtAdapter](#aavedebtadapter-is-protocoladapter)
   - [adapters/aave/AaveTokenAdapter](#aavetokenadapter-is-tokenadapter)
+  - [adapters/balancer/BalancerAdapter](#balanceradapter-is-protocoladapter)
+  - [adapters/balancer/BalancerTokenAdapter](#balancertokenadapter-is-tokenadapter)
   - [adapters/compound/CompoundAssetAdapter](#compoundassetadapter-is-protocoladapter)
   - [adapters/compound/CompoundDebtAdapter](#compounddebtadapter-is-protocoladapter)
   - [adapters/compound/CompoundTokenAdapter](#compoundtokenadapter-is-tokenadapter)
@@ -40,6 +42,14 @@ Debt adapter for Aave protocol.
 ## AaveTokenAdapter is [TokenAdapter](#tokenadapter-interface)
 
 Token adapter for ATokens.
+
+## BalancerAdapter is [ProtocolAdapter](#protocoladapter-interface)
+
+Adapter for Balancer protocol.
+
+## BalancerTokenAdapter is [TokenAdapter](#tokenadapter-interface)
+
+Token adapter for Balancer pool tokens.
 
 ## CompoundAssetAdapter is [ProtocolAdapter](#protocoladapter-interface)
 
