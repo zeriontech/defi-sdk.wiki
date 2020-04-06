@@ -3,6 +3,8 @@
 The main contract for interaction is **AdapterRegistry**.
 It allows to check balances and exchange rates for tokens used in the different protocols.
 
+Please, read the [Notes](#notes) before using this contract.
+
 --- 
 ```solidity
 getBalances(address account) returns (ProtocolBalance[])
@@ -124,3 +126,16 @@ In case adapter or asset is not supported by **AdapterManager** contract, functi
 In this case, one should be sure that token type used in the adapter is supported by the registry (or use "ERC20" token type instead).
 
 More detailed information about adapters may be found in [adapters](./Adapters) and [AdapterRegistry](./AdapterRegistry) documentation.
+
+## Notes
+
+1. To check DSR balance, Maker **DSProxy**'s address should be used as `account` parameter.
+
+2. Zero balances are filtered out, adapter balances and protocols without positive balances are filtered out, too.
+
+3. If the balance is inaccessible, the registry will return 0 and, thus, will filter out the balance.
+
+4. If the token's metadata is inaccessible, the **AdapterRegistry** contract will return 
+    - "Not available" as token name, 
+    - "N/A" as token symbol,
+    - 0 as token decimals.
