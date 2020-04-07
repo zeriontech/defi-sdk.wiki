@@ -170,6 +170,7 @@ tokenType() returns (string)
 ```
 
 MUST return token type (default is "ERC20").
+Currently supported token types are: "ERC20", "AToken", "Balancer pool token", "CToken", "Curve pool token", "IdleToken", "YToken", "Chai token", "PoolTogether pool", and "Uniswap V1 pool token.
 
 --- 
 ```solidity
