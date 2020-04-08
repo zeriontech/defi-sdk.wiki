@@ -80,6 +80,23 @@ The function works exactly as `getBalances()`, but iterates only over the select
 
 --- 
 ```solidity
+getAdapterBalances(address account, address[] adapters) returns (AdapterBalance[])
+```
+
+The function iterates only over the selected adapters.
+`adapters` may consist both of supported and unsupported adapters.
+
+--- 
+```solidity
+getAdapterBalance(address account, address adapter, address[] tokens) returns (AdapterBalance)
+```
+
+The function iterates only over the selected tokens for the selected adapter.
+This is the preferred way of getting balances for pools like Uniswap V1 and Balancer (as they do not have any supported tokens in the registry).
+The best option of getting the adapter address is calling `getProtocolAdapters('Protocol name')[0]`.
+
+--- 
+```solidity
 getProtocolNames() returns (string[])
 ```
 
@@ -120,7 +137,7 @@ Both functions returns the representation of the token's full share (1e18) in th
 The first one will show the real underlying tokens (e.g. cDAI and cUSDC for Curve Compound pool).
 The second will try to recover the "deepest" underlying tokens (e.g. DAI and USDC for Curve Compound pool).
 
-## Using AdapterManager contract with non-supported adapters
+## Using AdapterRegistry contract with non-supported adapters
 
 In case adapter or asset is not supported by **AdapterManager** contract, functions with adapters (and assets) being function's arguments may be used (e.g. `getAdapterBalances()` function).
 In this case, one should be sure that token type used in the adapter is supported by the registry (or use "ERC20" token type instead).
