@@ -128,12 +128,11 @@ Token adapter for PoolTogether pools.
 ## SynthetixAssetAdapter is [ProtocolAdapter](#protocoladapter-interface)
 
 Asset adapter for Synthetix protocol.
-Returns amount of SNX tokens locked by minting sUSD tokens.
-
+Returns SNX collateral (SNX tokens + escrowed rewards), against which synths can be issued.
 ## SynthetixDebtAdapter is [ProtocolAdapter](#protocoladapter-interface)
 
 Debt adapter for Synthetix protocol.
-Returns amount of sUSD tokens that should be burned to unlock SNX tokens.
+Returns sUSD debt to the protocol.
 
 ## UniswapV1Adapter is [ProtocolAdapter](#protocoladapter-interface)
 
