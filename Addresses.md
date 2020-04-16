@@ -21,6 +21,7 @@ AdapterRegistry address is [0x06FE76B2f432fdfEcAEf1a7d4f6C3d41B5861672](https://
 | PoolTogetherAdapter | [0x6D4bD4137D0B2BD7146CD7bBcF57065C8f8eC080](https://etherscan.io/address/0x6D4bD4137D0B2BD7146CD7bBcF57065C8f8eC080) |
 | SynthetixAssetAdapter | [0x3fa5029121537a3895CA0ca196828f57B13B0Ce8](https://etherscan.io/address/0x3fa5029121537a3895CA0ca196828f57B13B0Ce8) |
 | SynthetixDebtAdapter | [0x8537550aceCCEF73Af7b05c83e25e80f2531C964](https://etherscan.io/address/0x8537550aceCCEF73Af7b05c83e25e80f2531C964) |
+| TokenSetsAdapter | [0x6Dd6a07Ca202514ad502676fc42F76A6a7DcD65B](https://etherscan.io/address/0x6Dd6a07Ca202514ad502676fc42F76A6a7DcD65B) |
 | UniswapV1Adapter | [0x40706a6CDFEB61817EAdf7766EDb6724065088CC](https://etherscan.io/address/0x40706a6CDFEB61817EAdf7766EDb6724065088CC) |
 | ZrxAdapter | [0x42F21fBD1C8711b2EdD0853f98feD73E6A5d280D](https://etherscan.io/address/0x42F21fBD1C8711b2EdD0853f98feD73E6A5d280D) |
 
@@ -36,5 +37,6 @@ AdapterRegistry address is [0x06FE76B2f432fdfEcAEf1a7d4f6C3d41B5861672](https://
 | IearnTokenAdapter | [0x65B23774daE2a5be02dD275918DDF048d177a5B4](https://etherscan.io/address/0x65B23774daE2a5be02dD275918DDF048d177a5B4) |
 | ChaiTokenAdapter | [0x186106d8369591fACD3D80124B6e4f5d0F2f9418](https://etherscan.io/address/0x186106d8369591fACD3D80124B6e4f5d0F2f9418) |
 | PoolTogetherTokenAdapter | [0xAa296ECA3C01fcC70EB621D6d2bA0292Ff58555D](https://etherscan.io/address/0xAa296ECA3C01fcC70EB621D6d2bA0292Ff58555D) |
+| TokenSetsTokenAdapter | [0xB917614900c8A761242907fE791aB57a4a1e848C](https://etherscan.io/address/0xB917614900c8A761242907fE791aB57a4a1e848C) |
 | UniswapV1TokenAdapter | [0xb260687cc277c0BFF48c9C482c16BC62f4eBa927](https://etherscan.io/address/0xb260687cc277c0BFF48c9C482c16BC62f4eBa927) |
 | ERC20TokenAdapter | [0x85609AfE45eE16e52aCB33b8AD103531fC959647](https://etherscan.io/address/0x85609AfE45eE16e52aCB33b8AD103531fC959647) |
