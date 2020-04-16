@@ -25,6 +25,8 @@
   - [adapters/poolTogether/PoolTogetherTokenAdapter](#pooltogethertokenadapter-is-tokenadapter)
   - [adapters/synthetix/SynthetixAssetAdapter](#synthetixassetadapter-is-protocoladapter)
   - [adapters/synthetix/SynthetixDebtAdapter](#synthetixdebtadapter-is-protocoladapter)
+  - [adapters/tokenSets/TokenSetsAdapter](#tokensetsadapter-is-protocoladapter)
+  - [adapters/tokenSets/TokenSetsTokenAdapter](#tokensetstokenadapter-is-tokenadapter)
   - [adapters/uniswap/UniswapV1Adapter](#uniswapv1adapter-is-protocoladapter)
   - [adapters/uniswap/UniswapV1TokenAdapter](#uniswapv1tokenadapter-is-tokenadapter)
   - [adapters/zrx/ZrxAdapter](#zrxadapter-is-protocoladapter)
@@ -134,6 +136,14 @@ Returns SNX collateral (SNX tokens + escrowed rewards), against which synths can
 Debt adapter for Synthetix protocol.
 Returns sUSD debt to the protocol.
 
+## TokenSetsAdapter is [ProtocolAdapter](#protocoladapter-interface)
+
+Adapter for TokenSets.
+
+## TokenSetsTokenAdapter is [TokenAdapter](#tokenadapter-interface)
+
+Token adapter for SetTokens.
+
 ## UniswapV1Adapter is [ProtocolAdapter](#protocoladapter-interface)
 
 Adapter for Uniswap V1 protocol.
@@ -169,7 +179,7 @@ tokenType() returns (string)
 ```
 
 MUST return token type (default is "ERC20").
-Currently supported token types are: "ERC20", "AToken", "Balancer pool token", "CToken", "Curve pool token", "IdleToken", "YToken", "Chai token", "PoolTogether pool", and "Uniswap V1 pool token.
+Currently supported token types are: "ERC20", "AToken", "Balancer pool token", "CToken", "Curve pool token", "IdleToken", "YToken", "Chai token", "PoolTogether pool", "SetToken", and "Uniswap V1 pool token.
 
 --- 
 ```solidity
