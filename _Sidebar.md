@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [Addresses](./Addresses)
   * [Interacting](./Interacting)
   * [Adding new adapters](./Adding-new-adapters)
   * [AdapterRegistry](./AdapterRegistry)
