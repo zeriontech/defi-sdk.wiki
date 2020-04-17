@@ -10,6 +10,8 @@
   - [adapters/compound/CompoundTokenAdapter](#compoundtokenadapter-is-tokenadapter)
   - [adapters/curve/CurveAdapter](#curveadapter-is-protocoladapter)
   - [adapters/curve/CurveTokenAdapter](#curvetokenadapter-is-tokenadapter)
+  - [adapters/dmm/DmmAssetAdapter](#dmmassetadapter-is-protocoladapter)
+  - [adapters/dmm/DmmTokenAdapter](#dmmtokenadapter-is-tokenadapter)
   - [adapters/dydx/DyDxAssetAdapter](#dydxassetadapter-is-protocoladapter)
   - [adapters/dydx/DyDxDebtAdapter](#dydxdebtadapter-is-protocoladapter)
   - [adapters/idle/IdleAdapter](#idleadapter-is-protocoladapter)
@@ -72,6 +74,16 @@ Adapter for [curve.fi](https://curve.fi/) protocol.
 ## CurveTokenAdapter is [TokenAdapter](#tokenadapter-interface)
 
 Token adapter for Curve pool tokens. Supports only Compound, Y, and BUSD pools.
+
+## DmmAssetAdapter is [ProtocolAdapter](#protocoladapter-interface)
+
+Adapter for DeFi Money Market.
+DMM doesn't have a notion of on-chain debt/borrowing (for now).
+Therefore, there's no debt-related adapter in here and it was left out on purpose!
+
+## DmmTokenAdapter is [TokenAdapter](#tokenadapter-interface)
+
+Token adapter for MTokens.
 
 ## DyDxAssetAdapter is [ProtocolAdapter](#protocoladapter-interface)
 
