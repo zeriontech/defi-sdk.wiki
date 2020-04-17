@@ -30,7 +30,7 @@ AdapterRegistry address is [0x06FE76B2f432fdfEcAEf1a7d4f6C3d41B5861672](https://
 | Contract Name | Address |
 | :------------ | :------ |
 | AaveTokenAdapter | [0x987F3db2eec36224ba3F2d907fD93eC8AA208aC3](https://etherscan.io/address/0x987F3db2eec36224ba3F2d907fD93eC8AA208aC3) |
-| BalancerTokenAdapter | [0xD0e355402eB6ac07b764b2404FD5AB6a4042c793](https://etherscan.io/address/0xD0e355402eB6ac07b764b2404FD5AB6a4042c793) |(https://etherscan.io/address/0xE6881a7d699d3A350Ce5bba0dbD59a9C36778Cb7) |
+| BalancerTokenAdapter | [0xb45c5AE417F70E4C52DFB784569Ce843a45FE8ca](https://etherscan.io/address/0xb45c5AE417F70E4C52DFB784569Ce843a45FE8ca) |(https://etherscan.io/address/0xE6881a7d699d3A350Ce5bba0dbD59a9C36778Cb7) |
 | CompoundTokenAdapter | [0x87968386134A636b3000c26a4B15126D41Bb8962](https://etherscan.io/address/0x87968386134A636b3000c26a4B15126D41Bb8962) |
 | CurveTokenAdapter | [0x0Fd0Ac01AA46178F37f2848ed201b6Dc92B77494](https://etherscan.io/address/0x0Fd0Ac01AA46178F37f2848ed201b6Dc92B77494) |
 | IdleTokenAdapter | [0xb72A4aF9052728B830c814A256600F9b0920DD95](https://etherscan.io/address/0xb72A4aF9052728B830c814A256600F9b0920DD95) |
