@@ -5,6 +5,8 @@
   - [adapters/aave/AaveTokenAdapter](#aavetokenadapter-is-tokenadapter)
   - [adapters/balancer/BalancerAdapter](#balanceradapter-is-protocoladapter)
   - [adapters/balancer/BalancerTokenAdapter](#balancertokenadapter-is-tokenadapter)
+  - [adapters/bancor/BancorAdapter](#bancoradapter-is-protocoladapter)
+  - [adapters/bancor/BancorTokenAdapter](#bancortokenadapter-is-tokenadapter)
   - [adapters/compound/CompoundAssetAdapter](#compoundassetadapter-is-protocoladapter)
   - [adapters/compound/CompoundDebtAdapter](#compounddebtadapter-is-protocoladapter)
   - [adapters/compound/CompoundTokenAdapter](#compoundtokenadapter-is-tokenadapter)
@@ -23,6 +25,8 @@
   - [adapters/maker/MCDAssetAdapter](#mcdassetadapter-is-protocoladapter-mkradapter-abstract-contract)
   - [adapters/maker/MCDDebtAdapter](#mcddebtadapter-is-protocoladapter-mkradapter-abstract-contract)
   - [adapters/maker/MKRAdapter (abstract contract)](#mkradapter-abstract-contract)
+  - [adapters/pieDAO/PieDAOPieAdapter](#piedaopieadapter-is-protocoladapter)
+  - [adapters/pieDAO/PieDAOPieTokenAdapter](#piedaopietokenadapter-is-tokenadapter)
   - [adapters/poolTogether/PoolTogetherAdapter](#pooltogetheradapter-is-protocoladapter)
   - [adapters/poolTogether/PoolTogetherTokenAdapter](#pooltogethertokenadapter-is-tokenadapter)
   - [adapters/synthetix/SynthetixAssetAdapter](#synthetixassetadapter-is-protocoladapter)
@@ -55,6 +59,14 @@ Adapter for Balancer protocol.
 
 Token adapter for Balancer pool tokens.
 
+## BancorAdapter is [ProtocolAdapter](#protocoladapter-interface)
+
+Adapter for Bancor pools. Address of SmartToken should be passed.
+
+## BancorTokenAdapter is [TokenAdapter](#tokenadapter-interface)
+
+Token adapter for SmartTokens. Works with Converters of version 11 and higher.
+
 ## CompoundAssetAdapter is [ProtocolAdapter](#protocoladapter-interface)
 
 Asset adapter for Compound protocol.
@@ -73,7 +85,7 @@ Adapter for [curve.fi](https://curve.fi/) protocol.
 
 ## CurveTokenAdapter is [TokenAdapter](#tokenadapter-interface)
 
-Token adapter for Curve pool tokens. Supports only Compound, Y, and BUSD pools.
+Token adapter for Curve pool tokens. Supports only Compound, Y, bUSD, and sUSDC pools.
 
 ## DmmAssetAdapter is [ProtocolAdapter](#protocoladapter-interface)
 
@@ -130,6 +142,14 @@ Debt adapter for Multi-Collateral Dai vaults.
 
 Base contract for Maker adapters.
 Includes all the required constants and `pure` functions with calculations.
+
+## PieDAOPieAdapter is [ProtocolAdapter](#protocoladapter-interface)
+
+Adapter for PieDAO protocol. Supports BTC++ only.
+
+## PieDAOPieTokenAdapter is [TokenAdapter](#tokenadapter-interface)
+
+Adapter for PieDAO protocol. Supports BTC++ only.
 
 ## PoolTogetherAdapter is [ProtocolAdapter](#protocoladapter-interface)
 
