@@ -40,7 +40,7 @@ Iterates over `adapters` and their tokens and appends balances.
 function getAdapterBalance(address account, address adapter, address[] tokens) returns (AdapterBalance)
 ```
 Iterates over `tokens` and appends balances.
-> NOTE! Filters out zero balances without positive balances.
+> NOTE! Filters out zero balances.
 
 --- 
 ```solidity
