@@ -35,6 +35,8 @@
   - [adapters/tokenSets/TokenSetsTokenAdapter](#tokensetstokenadapter-is-tokenadapter)
   - [adapters/uniswap/UniswapV1Adapter](#uniswapv1adapter-is-protocoladapter)
   - [adapters/uniswap/UniswapV1TokenAdapter](#uniswapv1tokenadapter-is-tokenadapter)
+  - [adapters/uniswap/UniswapV2Adapter](#uniswapv2adapter-is-protocoladapter)
+  - [adapters/uniswap/UniswapV2TokenAdapter](#uniswapv2tokenadapter-is-tokenadapter)
   - [adapters/zrx/ZrxAdapter](#zrxadapter-is-protocoladapter)
   - [adapters/ProtocolAdapter (interface)](#protocoladapter-interface)
   - [adapters/TokenAdapter (interface)](#tokenadapter-interface)
@@ -183,6 +185,14 @@ Adapter for Uniswap V1 protocol.
 ## UniswapV1TokenAdapter is [TokenAdapter](#tokenadapter-interface)
 
 Token adapter for Uniswap V1 pool tokens.
+
+## UniswapV2Adapter is [ProtocolAdapter](#protocoladapter-interface)
+
+Adapter for Uniswap V2 protocol.
+
+## UniswapV2TokenAdapter is [TokenAdapter](#tokenadapter-interface)
+
+Token adapter for Uniswap V2 pool tokens (pairs).
 
 ## ZrxAdapter is [ProtocolAdapter](#protocoladapter-interface)
 
